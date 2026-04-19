@@ -1,0 +1,47 @@
+{
+    "Map/SizeTest": {
+        "height": 4300,
+        "width": 2
+    },
+    "activeFile": "MeadowSpriteSheet.tsx",
+    "expandedProjectPaths": [
+        "."
+    ],
+    "fileStates": {
+        "MeadowSpriteSheet.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "MeadowSpriteSheet3232.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "grass.tmx": {
+            "scale": 2,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 381.75,
+                "y": 131.5
+            }
+        }
+    },
+    "last.imagePath": "C:/Users/Administrator/Documents/LawnMowerLite/assets",
+    "map.lastUsedFormat": "tmx",
+    "map.orientation": "2",
+    "openFiles": [
+        "grass.tmx",
+        "MeadowSpriteSheet.tsx",
+        "MeadowSpriteSheet3232.tsx"
+    ],
+    "project": "lawnmower.tiled-project",
+    "recentFiles": [
+        "grass.tmx",
+        "MeadowSpriteSheet3232.tsx",
+        "MeadowSpriteSheet.tsx"
+    ],
+    "tileset.lastUsedFormat": "tsx",
+    "tileset.tileSize": {
+        "height": 32,
+        "width": 32
+    }
+}
